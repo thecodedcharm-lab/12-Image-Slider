@@ -23,9 +23,7 @@ Explore images through a simple, smooth, and engaging slider experience.
 - **CSS3** – Styling and responsive layout
 - **JavaScript** – Interactivity and DOM manipulation
 
-## 📸 Preview
 
-<!-- Add your project screenshot here -->
 
 ## 📂 Project Structure
 
@@ -43,7 +41,7 @@ Image-Slider/
 1. Clone this repository:
 
 ```bash
-git clone 
+git clone https://github.com/thecodedcharm-lab/12-Image-Slider
 ```
 
 2. Open the project folder.
